@@ -117,7 +117,7 @@ The Caddy executable and all private certificate material are intentionally excl
 ## Installation
 
 ```powershell
-git clone https://github.com/Ali4156/Secure-Exam-System.git
+git clone https://github.com/rajaalishahid/Secure-Exam-System.git
 cd Secure-Exam-System
 py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
